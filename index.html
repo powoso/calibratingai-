@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calibrating.ai - Premium AI Domain For Sale</title>
+  <meta name="description" content="Calibrating.ai is a premium domain name available for purchase. Perfect for AI calibration, machine learning, and artificial intelligence ventures.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --bg-primary: #0a0a0f;
+      --bg-secondary: #12121a;
+      --accent: #6366f1;
+      --accent-bright: #818cf8;
+      --accent-glow: rgba(99, 102, 241, 0.3);
+      --text-primary: #f1f5f9;
+      --text-secondary: #94a3b8;
+      --text-muted: #64748b;
+      --border: rgba(99, 102, 241, 0.15);
+      --gradient-start: #6366f1;
+      --gradient-mid: #a855f7;
+      --gradient-end: #ec4899;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg-primary);
+      color: var(--text-primary);
+      overflow-x: hidden;
+      min-height: 100vh;
+    }
+
+    /* Animated background */
+    .bg-grid {
+      position: fixed;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(99, 102, 241, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(99, 102, 241, 0.03) 1px, transparent 1px);
+      background-size: 60px 60px;
+      z-index: 0;
+    }
+
+    .bg-glow {
+      position: fixed;
+      top: -30%;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 800px;
+      height: 800px;
+      background: radial-gradient(circle, rgba(99, 102, 241, 0.08) 0%, transparent 70%);
+      z-index: 0;
+      animation: pulse-glow 8s ease-in-out infinite;
+    }
+
+    .bg-glow-2 {
+      position: fixed;
+      bottom: -20%;
+      right: -10%;
+      width: 600px;
+      height: 600px;
+      background: radial-gradient(circle, rgba(168, 85, 247, 0.06) 0%, transparent 70%);
+      z-index: 0;
+      animation: pulse-glow 10s ease-in-out infinite reverse;
+    }
+
+    @keyframes pulse-glow {
+      0%, 100% { opacity: 0.5; transform: translateX(-50%) scale(1); }
+      50% { opacity: 1; transform: translateX(-50%) scale(1.1); }
+    }
+
+    /* Floating particles */
+    .particles {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      overflow: hidden;
+    }
+
+    .particle {
+      position: absolute;
+      width: 3px;
+      height: 3px;
+      background: var(--accent);
+      border-radius: 50%;
+      opacity: 0;
+      animation: float-up linear infinite;
+    }
+
+    @keyframes float-up {
+      0% { opacity: 0; transform: translateY(100vh) scale(0); }
+      10% { opacity: 0.6; }
+      90% { opacity: 0.6; }
+      100% { opacity: 0; transform: translateY(-10vh) scale(1); }
+    }
+
+    .content {
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Hero section */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+      text-align: center;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.5rem 1.25rem;
+      background: rgba(99, 102, 241, 0.1);
+      border: 1px solid var(--border);
+      border-radius: 100px;
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: var(--accent-bright);
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      margin-bottom: 2.5rem;
+      animation: fade-in-down 0.8s ease-out;
+    }
+
+    .badge .dot {
+      width: 8px;
+      height: 8px;
+      background: #22c55e;
+      border-radius: 50%;
+      animation: blink 2s ease-in-out infinite;
+    }
+
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.3; }
+    }
+
+    .domain-name {
+      font-size: clamp(3rem, 8vw, 6.5rem);
+      font-weight: 900;
+      letter-spacing: -0.03em;
+      line-height: 1.05;
+      margin-bottom: 1.5rem;
+      animation: fade-in-up 1s ease-out 0.2s both;
+    }
+
+    .domain-name .highlight {
+      background: linear-gradient(135deg, var(--gradient-start), var(--gradient-mid), var(--gradient-end));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .domain-name .tld {
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .tagline {
+      font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+      color: var(--text-secondary);
+      max-width: 600px;
+      line-height: 1.6;
+      margin-bottom: 3rem;
+      font-weight: 300;
+      animation: fade-in-up 1s ease-out 0.4s both;
+    }
+
+    .cta-group {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1rem;
+      animation: fade-in-up 1s ease-out 0.6s both;
+    }
+
+    .cta-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      padding: 1.1rem 2.5rem;
+      background: linear-gradient(135deg, var(--gradient-start), var(--gradient-mid));
+      color: white;
+      font-size: 1.1rem;
+      font-weight: 600;
+      border: none;
+      border-radius: 14px;
+      cursor: pointer;
+      text-decoration: none;
+      transition: all 0.3s ease;
+      box-shadow: 0 0 30px var(--accent-glow), 0 4px 20px rgba(0,0,0,0.3);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .cta-button::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, transparent, rgba(255,255,255,0.1), transparent);
+      transform: translateX(-100%);
+      transition: transform 0.5s ease;
+    }
+
+    .cta-button:hover::before {
+      transform: translateX(100%);
+    }
+
+    .cta-button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 0 50px var(--accent-glow), 0 8px 30px rgba(0,0,0,0.4);
+    }
+
+    .cta-button svg {
+      width: 20px;
+      height: 20px;
+      transition: transform 0.3s ease;
+    }
+
+    .cta-button:hover svg {
+      transform: translateX(3px);
+    }
+
+    .cta-hint {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    /* Stats */
+    .stats {
+      display: flex;
+      gap: 3rem;
+      margin-top: 4rem;
+      animation: fade-in-up 1s ease-out 0.8s both;
+    }
+
+    .stat {
+      text-align: center;
+    }
+
+    .stat-value {
+      font-size: 1.8rem;
+      font-weight: 800;
+      background: linear-gradient(135deg, var(--gradient-start), var(--gradient-mid));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .stat-label {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      margin-top: 0.25rem;
+    }
+
+    /* Why section */
+    .why-section {
+      padding: 6rem 2rem;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .section-title {
+      font-size: clamp(2rem, 4vw, 3rem);
+      font-weight: 800;
+      text-align: center;
+      margin-bottom: 1rem;
+      letter-spacing: -0.02em;
+    }
+
+    .section-subtitle {
+      text-align: center;
+      color: var(--text-secondary);
+      font-size: 1.1rem;
+      max-width: 550px;
+      margin: 0 auto 4rem;
+      line-height: 1.6;
+    }
+
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .feature-card {
+      background: rgba(18, 18, 26, 0.8);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 2rem;
+      transition: all 0.3s ease;
+      backdrop-filter: blur(10px);
+    }
+
+    .feature-card:hover {
+      border-color: rgba(99, 102, 241, 0.3);
+      transform: translateY(-4px);
+      box-shadow: 0 8px 40px rgba(99, 102, 241, 0.1);
+    }
+
+    .feature-icon {
+      width: 48px;
+      height: 48px;
+      background: linear-gradient(135deg, rgba(99, 102, 241, 0.15), rgba(168, 85, 247, 0.15));
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.4rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .feature-card h3 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin-bottom: 0.75rem;
+    }
+
+    .feature-card p {
+      color: var(--text-secondary);
+      line-height: 1.6;
+      font-size: 0.95rem;
+    }
+
+    /* Use cases */
+    .use-cases {
+      padding: 4rem 2rem 6rem;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .use-case-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .use-case {
+      display: flex;
+      align-items: center;
+      gap: 1.25rem;
+      padding: 1.25rem 1.75rem;
+      background: rgba(18, 18, 26, 0.6);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      transition: all 0.3s ease;
+    }
+
+    .use-case:hover {
+      border-color: rgba(99, 102, 241, 0.3);
+      background: rgba(99, 102, 241, 0.05);
+    }
+
+    .use-case-icon {
+      font-size: 1.5rem;
+      flex-shrink: 0;
+    }
+
+    .use-case-text {
+      flex: 1;
+    }
+
+    .use-case-text strong {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 0.2rem;
+    }
+
+    .use-case-text span {
+      color: var(--text-secondary);
+      font-size: 0.9rem;
+    }
+
+    /* Final CTA */
+    .final-cta {
+      padding: 6rem 2rem 8rem;
+      text-align: center;
+    }
+
+    .final-cta-box {
+      max-width: 700px;
+      margin: 0 auto;
+      padding: 4rem 3rem;
+      background: linear-gradient(135deg, rgba(99, 102, 241, 0.08), rgba(168, 85, 247, 0.05));
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .final-cta-box::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--accent-bright), transparent);
+    }
+
+    .final-cta-box h2 {
+      font-size: clamp(1.8rem, 4vw, 2.5rem);
+      font-weight: 800;
+      margin-bottom: 1rem;
+      letter-spacing: -0.02em;
+    }
+
+    .final-cta-box p {
+      color: var(--text-secondary);
+      font-size: 1.1rem;
+      margin-bottom: 2.5rem;
+      line-height: 1.6;
+    }
+
+    .price-hint {
+      display: inline-block;
+      padding: 0.5rem 1.25rem;
+      background: rgba(99, 102, 241, 0.1);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      color: var(--accent-bright);
+      font-size: 0.9rem;
+      font-weight: 500;
+      margin-bottom: 2rem;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 2rem;
+      color: var(--text-muted);
+      font-size: 0.8rem;
+      border-top: 1px solid rgba(99, 102, 241, 0.08);
+    }
+
+    footer a {
+      color: var(--text-secondary);
+      text-decoration: none;
+    }
+
+    /* Scroll animations */
+    .reveal {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 0.8s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @keyframes fade-in-up {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fade-in-down {
+      from { opacity: 0; transform: translateY(-10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Responsive */
+    @media (max-width: 640px) {
+      .stats {
+        gap: 1.5rem;
+      }
+
+      .stat-value {
+        font-size: 1.4rem;
+      }
+
+      .features-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .final-cta-box {
+        padding: 3rem 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="bg-grid"></div>
+  <div class="bg-glow"></div>
+  <div class="bg-glow-2"></div>
+
+  <div class="particles" id="particles"></div>
+
+  <div class="content">
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="badge">
+        <span class="dot"></span>
+        Premium Domain Available
+      </div>
+
+      <h1 class="domain-name">
+        <span class="highlight">Calibrating</span><span class="tld">.ai</span>
+      </h1>
+
+      <p class="tagline">
+        Own the definitive domain for AI calibration &mdash; the critical process that separates reliable AI from unreliable guesswork.
+      </p>
+
+      <div class="cta-group">
+        <a href="https://sedo.com/search/?member=3B-biwdAidcIlKUgkazpFZN9p8-xl4K2wzh-qXXx" class="cta-button" target="_blank" rel="noopener">
+          Make an Offer
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3" /></svg>
+        </a>
+        <span class="cta-hint">Secure this domain via Sedo &mdash; the world&rsquo;s largest domain marketplace</span>
+      </div>
+
+      <div class="stats">
+        <div class="stat">
+          <div class="stat-value">$184B</div>
+          <div class="stat-label">AI Market 2025</div>
+        </div>
+        <div class="stat">
+          <div class="stat-value">.AI</div>
+          <div class="stat-label">Premium TLD</div>
+        </div>
+        <div class="stat">
+          <div class="stat-value">2 Word</div>
+          <div class="stat-label">Exact Match</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why this domain -->
+    <section class="why-section">
+      <h2 class="section-title reveal">Why <em>Calibrating.ai</em>?</h2>
+      <p class="section-subtitle reveal">A domain this relevant doesn't stay available long. Here's why it's a strategic asset.</p>
+
+      <div class="features-grid">
+        <div class="feature-card reveal">
+          <div class="feature-icon">&#9881;&#65039;</div>
+          <h3>Industry-Defining Keyword</h3>
+          <p>"Calibrating" is the core technical term for tuning AI models to produce accurate, trustworthy outputs. Every serious AI company needs calibration.</p>
+        </div>
+
+        <div class="feature-card reveal">
+          <div class="feature-icon">&#127793;</div>
+          <h3>Instant Brand Authority</h3>
+          <p>Launch with immediate credibility. Calibrating.ai tells customers, investors, and partners exactly what you do before they even click.</p>
+        </div>
+
+        <div class="feature-card reveal">
+          <div class="feature-icon">&#128640;</div>
+          <h3>SEO Powerhouse</h3>
+          <p>Exact-match domain with a premium .ai TLD. Built-in search advantage for the fastest-growing technology category in history.</p>
+        </div>
+
+        <div class="feature-card reveal">
+          <div class="feature-icon">&#128176;</div>
+          <h3>Appreciating Asset</h3>
+          <p>.ai domains have surged in value alongside the AI boom. Calibrating.ai sits at the intersection of scarcity and explosive demand.</p>
+        </div>
+
+        <div class="feature-card reveal">
+          <div class="feature-icon">&#127919;</div>
+          <h3>Memorable & Brandable</h3>
+          <p>Clean, professional, and impossible to misspell. One mention and people remember it. That's the power of a perfect domain.</p>
+        </div>
+
+        <div class="feature-card reveal">
+          <div class="feature-icon">&#127760;</div>
+          <h3>Global Appeal</h3>
+          <p>"Calibrating" is universally understood across English-speaking markets. Works for startups, enterprises, SaaS products, and research labs alike.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Use cases -->
+    <section class="use-cases">
+      <h2 class="section-title reveal">Perfect For</h2>
+      <p class="section-subtitle reveal">This domain is versatile enough for any venture in the AI calibration space.</p>
+
+      <div class="use-case-list">
+        <div class="use-case reveal">
+          <span class="use-case-icon">&#129302;</span>
+          <div class="use-case-text">
+            <strong>AI Calibration Platform</strong>
+            <span>A SaaS tool for fine-tuning and calibrating machine learning models</span>
+          </div>
+        </div>
+        <div class="use-case reveal">
+          <span class="use-case-icon">&#128202;</span>
+          <div class="use-case-text">
+            <strong>Model Evaluation Service</strong>
+            <span>Benchmarking and calibration testing for enterprise AI deployments</span>
+          </div>
+        </div>
+        <div class="use-case reveal">
+          <span class="use-case-icon">&#128218;</span>
+          <div class="use-case-text">
+            <strong>AI Research & Education</strong>
+            <span>Content hub or course platform for AI calibration methodologies</span>
+          </div>
+        </div>
+        <div class="use-case reveal">
+          <span class="use-case-icon">&#9989;</span>
+          <div class="use-case-text">
+            <strong>AI Safety & Compliance</strong>
+            <span>Consulting firm specializing in AI reliability, bias detection, and model trust</span>
+          </div>
+        </div>
+        <div class="use-case reveal">
+          <span class="use-case-icon">&#128161;</span>
+          <div class="use-case-text">
+            <strong>Your Next Big Idea</strong>
+            <span>The AI industry is moving fast &mdash; this domain positions you at the forefront</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="final-cta">
+      <div class="final-cta-box reveal">
+        <h2>Don&rsquo;t let someone else<br>claim this domain.</h2>
+        <p>Premium .ai domains are finite. The right name can be worth millions to the right company. Calibrating.ai is available now &mdash; but it won&rsquo;t be forever.</p>
+        <div class="price-hint">&#128274; Secure purchase via Sedo &mdash; trusted by 2M+ customers</div>
+        <br><br>
+        <a href="https://sedo.com/search/?member=3B-biwdAidcIlKUgkazpFZN9p8-xl4K2wzh-qXXx" class="cta-button" target="_blank" rel="noopener">
+          Buy Calibrating.ai Now
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3" /></svg>
+        </a>
+      </div>
+    </section>
+
+    <footer>
+      <p>&copy; 2026 Calibrating.ai &mdash; Domain listed on <a href="https://sedo.com/search/?member=3B-biwdAidcIlKUgkazpFZN9p8-xl4K2wzh-qXXx" target="_blank" rel="noopener">Sedo</a></p>
+    </footer>
+
+  </div>
+
+  <script>
+    // Create floating particles
+    const container = document.getElementById('particles');
+    for (let i = 0; i < 30; i++) {
+      const particle = document.createElement('div');
+      particle.className = 'particle';
+      particle.style.left = Math.random() * 100 + '%';
+      particle.style.animationDuration = (8 + Math.random() * 12) + 's';
+      particle.style.animationDelay = (Math.random() * 10) + 's';
+      particle.style.width = particle.style.height = (2 + Math.random() * 3) + 'px';
+      container.appendChild(particle);
+    }
+
+    // Scroll reveal
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  </script>
+
+</body>
+</html>
